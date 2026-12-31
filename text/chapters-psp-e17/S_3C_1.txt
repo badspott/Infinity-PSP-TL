@@ -759,7 +759,7 @@ CN PLACEHOLDER
 (Это же...)
 
 （今の………………）%K%P
-(That was......)
+(That was...)
 CN PLACEHOLDER
 (Это была...)
 
